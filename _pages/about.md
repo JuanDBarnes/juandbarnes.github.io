@@ -12,7 +12,7 @@ I have completed the coursework for this degree, and I am now working on my thes
 of Facundo Albornoz (Nottingham–UdeSA). In addition, I serve as a Consultant (Research Assistant) at the
 Socioeconomic Research Department at [CAF—Development Bank of Latin America and the Caribbean](https://www.caf.com/).
 
-My research interests are in labor economics, development, and empirical IO. My current research
+My research interests are in labor economics, development, and firm dynamics. My current research
 focuses on firm data from Peru to examine how the adoption of the internet and the enforcement of
 labor regulations influence productivity and employment composition. Alongside this firm-level work,
 I study rural labor markets in Latin America with Dolores de la Mata (CAF), Mariana Marchionni, and

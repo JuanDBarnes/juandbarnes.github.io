@@ -30,11 +30,23 @@ Experience
   * Administrative and survey datasets processed to produce statistical reports for provincial
     government planning
 
-Research
+Working Papers
 ======
-<ul>{% for post in site.publications reversed %}
+<ul>{% for post in site.publications reversed %}{% if post.category == 'workingpapers' %}
   {% include archive-single-cv.html %}
-{% endfor %}</ul>
+{% endif %}{% endfor %}</ul>
+
+Policy Papers
+======
+<ul>{% for post in site.publications reversed %}{% if post.category == 'policy' %}
+  {% include archive-single-cv.html %}
+{% endif %}{% endfor %}</ul>
+
+Earlier Work
+======
+<ul>{% for post in site.publications reversed %}{% if post.category == 'earlier' %}
+  {% include archive-single-cv.html %}
+{% endif %}{% endfor %}</ul>
 
 Teaching
 ======

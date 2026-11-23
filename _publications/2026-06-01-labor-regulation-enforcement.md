@@ -1,5 +1,5 @@
 ---
-title: "Enforcement Inside Formality: The Response of Peru's Formal Firms to the Expansion of Labor Inspections"
+title: "Labor Regulation Enforcement and Productivity: Evidence from Peruvian Plants"
 collection: publications
 category: workingpapers
 permalink: /publication/2026-06-01-labor-regulation-enforcement
