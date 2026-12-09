@@ -16,6 +16,7 @@ Education
 * M.A. in Economics, Universidad de San Andrés, in progress (coursework completed)
 * B.A. in Economics, Universidad Nacional del Nordeste, 2023
 
+
 Experience
 ======
 * 2024 – present: **Research Assistant / Consultant**, CAF – Development Bank of Latin America
@@ -48,6 +49,9 @@ Earlier Work
   {% include archive-single-cv.html %}
 {% endif %}{% endfor %}</ul>
 
+Fellowships, Honors and Awards
+======
+* Scholarship for Graduate Studies, Universidad de San Andrés, March 2023
 Teaching
 ======
 <ul>{% for post in site.teaching reversed %}

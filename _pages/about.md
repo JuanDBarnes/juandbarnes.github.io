@@ -23,9 +23,6 @@ I hold a Bachelor's degree in Economics from [Universidad Nacional del Nordeste]
 I previously worked in public sector consulting, mainly focused on regional and development policy,
 at PUNTO Labs and at the Provincial Institute of Statistics of Chaco.
 
-In November 2026, I will attend the [RIDGE Summer School](https://www.ridge.org.uy/) and the
-LACEA-LAMES Annual Meeting in Lima.
-
 ## Contact
 
 The best way to reach me is by email at
