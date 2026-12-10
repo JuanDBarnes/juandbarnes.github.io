@@ -22,8 +22,3 @@ vulnerable employment.
 I hold a Bachelor's degree in Economics from [Universidad Nacional del Nordeste](https://www.unne.edu.ar/).
 I previously worked in public sector consulting, mainly focused on regional and development policy,
 at PUNTO Labs and at the Provincial Institute of Statistics of Chaco.
-
-## Contact
-
-The best way to reach me is by email at
-[jbarnes@udesa.edu.ar](mailto:jbarnes@udesa.edu.ar).
